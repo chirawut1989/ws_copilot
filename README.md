@@ -1,0 +1,2 @@
+# ws_copilot
+workshop
